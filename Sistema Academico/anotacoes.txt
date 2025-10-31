@@ -1,0 +1,23 @@
+MENU PRINCIPAL
+1- Menu de Cursos
+2- Cadastro de Alunos
+9- Excluir
+(50% Feito)
+
+SisCurso (Feito e completo)
+
+11- Adicionar Novo Curso
+12- Adicionar disciplinas ao curso
+13- Pesquisar Cursos Pelo ID
+14- Remover Curso
+15- Listar Cursos
+19- Sair
+
+
+MENU DISCIPLINAS
+
+21- Adicionar Disciplinas 
+22- Pesquisar Disciplinas Pelo ID 
+23- Listar Disciplinas 
+24- Excluir Disciplinas
+29- Sair

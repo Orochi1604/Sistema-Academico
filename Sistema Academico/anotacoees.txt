@@ -1,0 +1,31 @@
+ PROJETO:
+    Individualmente: Projeto Pedro Henrique dos Santos Amorim: Sistema Acadêmico;
+
+    ATIVIDADES
+
+CRIAÇÃO PROJETO
+Individualmente cada aluno deverá criar um projeto para o desenvolvimento, atenção, este projeto
+será incrementado futuramente de acordo com o conteúdo da disciplina, sendo assim crie-o em um
+local de fácil acesso e mantenha cópias de backup.
+
+APLICAÇÃO DE POO E REFATORAÇÃO
+O projeto deverá conter todos os requisitos de POO conforme descritos pelo professor, será comum
+a necessidade de refatoração do projeto a medida que novos recursos de POO forem apresentados
+durante as aulas.
+
+MENUS INTERATIVOS
+Cada aluno deverá criar o menu de acesso para seu projeto, o menu deverá ter dois níveis, o
+primeiro nível deverá demonstrar as funcionalidades e o segundo nível deverá conter as opções de
+inserção, alteração, exclusão e pesquisa, por hora não deverá existir um menu para a tabela
+associativa (que contém apenas chaves primárias e chaves estrangeiras).
+
+BASE DE DADOS (LIST, ESTRUCTURE, VECTOR)
+Todo projeto deverá conter uma estrutura de armazenamento, nas fases iniciais o projeto irá
+persistir dados em memória RAM, ao evoluir o projeto, passará a armazenar dados em estrutura
+física (arquivo) e posteriormente em banco de dados relacional.
+
+METODOS DE PERSISTÊNCIA
+Crie os 4 métodos (inserção, alteração, exclusão e pesquisa) para cada uma das tabelas do projeto.
+Outros métodos de controle também poderão ser criados de acordo com a necessidade.
+
+3° Entidade do projeto não é para ser feitos;
